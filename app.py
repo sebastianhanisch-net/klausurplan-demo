@@ -55,6 +55,19 @@ with st.container(key="kopf"):
     st.title("🗓️ Klausurplan: feste Terminzahl, Abstand statt Farbzahl")
 st.markdown(T.einleitung())
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/klausurplan-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Ein Klausurplan darf niemandem zwei Prüfungen zur selben Zeit geben. Trotzdem kann jemand drei Klausuren an drei Terminen hintereinander haben. Darum vergibt diese Demo Strafpunkte, umso mehr, je näher zwei Klausuren einer Person liegen, und vergleicht an erfundenen Hochschulen mehrere Wege, einen Plan zu bauen.
+
+Zusätzliche Termine helfen nur, wenn der Plan sie auch belegt. Wer die Klausuren auf die ersten Termine drängt, gewinnt durch eine längere Prüfungszeit nichts. Schon das bloße Nutzen der Termine senkt die Strafpunkte; wer außerdem Klausurgruppen gezielt auf Termine verteilt und einzelne Klausuren verschiebt, senkt sie in diesen Plänen noch weiter. Die Strafpunkte sind eine Vereinbarung, kein gemessener Stress.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/klausurplan-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert ein Klausurplan als Färbung", expanded=True):
     st.markdown(T.SO_FUNKTIONIERT)
 
@@ -208,6 +221,25 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/klausurplan-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind Klausuren, Personen und ihre Belegung, also wer welche Klausur schreibt, und eine feste Zahl von Terminen in einer Reihe. Gesucht ist ein Termin je Klausur, sodass niemand zwei Klausuren gleichzeitig hat und die Strafpunkte für dicht liegende Klausuren möglichst klein sind.
+
+| Symbol | Bedeutung |
+|---|---|
+| $N, S$ | Zahl der Klausuren, Zahl der Personen |
+| $E_s$ | Klausuren der Person $s$ |
+| $w_{ij}$ | Zahl der Personen, die Klausur $i$ und $j$ schreiben |
+| $k$ | Zahl der Termine |
+| $t_i$ | Termin der Klausur $i$, eine Zahl von 1 bis $k$ |
+| $\chi, \omega$ | kleinste Terminzahl ohne Konflikt, Cliquenzahl (untere Schranke) |
+| $c(d)$ | Strafpunkte je gemeinsamer Person bei $d$ Terminen Abstand |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/klausurplan-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(T.FORMELN_MARKDOWN)
 
 st.markdown("---")
