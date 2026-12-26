@@ -110,9 +110,9 @@ bestimmt nur die Cliquenzahl exakt. Die Reihenfolge R ist ab k = 8 die beste
 gefundene. TabuCol ist nicht abgestimmt; die Lokalsuche ist auf getrennten Zufalls-Seeds abgestimmt (6 Einstellungen,
 gewählte am Rand des Rasters).
 
-**Bekannte Probleme und Unsicherheiten.** Rechenzeiten in der Cloud sind nicht gemessen. Literaturangaben (Carter, Laporte,
-Lee 1996; Hertz, de Werra 1987; Galinier, Hao 1999; Brélaz 1979) sind nur über Kurzfassungen und Übersichten gelesen; die
-Tabudauer-Formel nach Galinier und Hao stammt aus dem Gedächtnis und ist vor Veröffentlichung am Original zu prüfen.
+**Bekannte Probleme und Unsicherheiten.** Rechenzeiten in der Cloud sind nicht gemessen. Die Tabudauer (Zufall 0 bis 9 plus
+0,6 mal Zahl der Klausuren in Konflikt) ist die Einstellung, mit der Moalic und Gondran (arXiv 1401.2184) TabuCol rechnen; sie
+schreiben sie Galinier und Hao (1999) zu. Welche Arbeit wofür gelesen wurde, steht unter 📐.
 """
 
 FORMELN_MARKDOWN = r"""
@@ -153,7 +153,10 @@ $$
 
 Die Verfahren sind Heuristiken; exakt (CP-SAT, ein Worker) rechnet nur der Tabellen-Erzeuger der Demo, nicht die App.
 
-**Literatur** (nur über Kurzfassungen und Übersichten gelesen, vor Veröffentlichung am Original prüfen): Carter, Laporte, Lee,
-JORS 47(3), 1996 (Abstandsgewichte 16 bis 1); Hertz, de Werra, Computing 39(4), 1987 (TabuCol); Galinier, Hao, J. Comb. Optim. 3(4),
-1999 (Tabudauer); Brélaz, CACM 22(4), 1979 (DSATUR).
+**Literatur.** Gelesen: Aslan (arXiv 2306.00534) für die Strafe $2^{5-s}$ im Abstand von $s = 1$ bis $5$ Terminen auf den
+Toronto-Instanzen und für den Kempe-Tausch; eine Datenseite der University of Nottingham
+(people.cs.nott.ac.uk/pszrq/data.htm) dafür, dass diese Instanzen von Carter, Laporte und Lee (1996) stammen; Moalic und
+Gondran (arXiv 1401.2184) für TabuCol und die Tabudauer; Lewis (arXiv 2602.18246) für die DSATUR-Regel. Nach diesen Quellen
+zitiert, nicht im Original gelesen: Carter, Laporte, Lee, JORS 47(3), 1996; Hertz, de Werra, Computing 39(4), 1987; Galinier,
+Hao, J. Comb. Optim. 3(4), 1999; Brélaz, CACM 22(4), 1979.
 """

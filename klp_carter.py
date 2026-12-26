@@ -1,7 +1,7 @@
 """Abstandskosten nach Carter: Reihenfolge der Termine und Lokalsuche über konfliktfreie Pläne.
 
-Zwei Klausuren mit w gemeinsamen Personen im Abstand d = 1 .. 5 Termine kosten w · 2^(5-d) (16, 8, 4, 2, 1; Carter, Laporte,
-Lee 1996, Lesestufe S). Die Termine bilden eine Kette ohne Tage und Wochenenden (Vereinfachung).
+Zwei Klausuren mit w gemeinsamen Personen im Abstand d = 1 .. 5 Termine kosten w · 2^(5-d) (16, 8, 4, 2, 1; so bei Aslan,
+arXiv 2306.00534, auf den Instanzen nach Carter, Laporte, Lee 1996). Die Termine bilden eine Kette ohne Tage und Wochenenden (Vereinfachung).
 Lokalsuche: Simulated Annealing über zwei Züge, die einen konfliktfreien Plan konfliktfrei lassen: Verschieben einer Klausur
 in einen Termin ohne Nachbarn und Kempe-Tausch (eine zusammenhängende Kette zweier Termine tauscht ihre Termine)."""
 

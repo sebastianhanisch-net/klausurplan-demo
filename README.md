@@ -75,7 +75,16 @@ Neu gemessen mit eigenen Seeds; die Planwerte stammen aus einer Vormessung mit a
 * Termine als Kette ohne Tage, Wochenenden, Räume und Kapazitäten.
 * TabuCol ist nicht abgestimmt; mit mehr Iterationen kann es öfter χ treffen.
 * Für die Abstandskosten fand CP-SAT bei 30 Klausuren (10 s) keine Schranke über 0, bei 60 lief es nicht; „Optimum“ steht nur für bewiesene Fälle bei 8 und 10 Klausuren.
-* Rechenzeiten in der Cloud sind nicht gemessen. Literatur nur über Kurzfassungen und Übersichten gelesen; die Tabudauer-Formel ist am Original zu prüfen.
+* Rechenzeiten in der Cloud sind nicht gemessen.
+
+## Literatur
+
+* Aslan, A. (2023), arXiv 2306.00534: Strafe 2^(5−s) im Abstand von s = 1 bis 5 Terminen auf den Toronto-Instanzen, Kempe-Tausch.
+* Datenseite der University of Nottingham (https://people.cs.nott.ac.uk/pszrq/data.htm): die Toronto-Instanzen stammen von Carter, Laporte und Lee (1996).
+* Moalic, L. und Gondran, A., arXiv 1401.2184: TabuCol (Hertz, de Werra 1987) und die Tabudauer Zufall 0 bis 9 + 0,6 · Klausuren in Konflikt, die sie Galinier und Hao (1999) zuschreiben.
+* Lewis, R. (2026), arXiv 2602.18246: die DSATUR-Regel (Brélaz 1979).
+
+Die Originalarbeiten von 1979 bis 1999 werden nach diesen Quellen zitiert und sind nicht selbst gelesen.
 
 ## Verifikation
 

@@ -1,7 +1,7 @@
 """TabuCol (Hertz, de Werra 1987): feste Terminzahl k, Zahl der Konfliktkanten minimieren.
 
 Einstellung aus der Literatur, nicht abgestimmt: Tabudauer = Zufall 0 .. 9 + 0,6 · Zahl der Klausuren in Konflikt
-(nach Galinier, Hao 1999; Formel aus dem Gedächtnis, Lesestufe G). Je Iteration werden alle Züge (Klausur in Konflikt,
+(so bei Moalic und Gondran, arXiv 1401.2184, die diese Einstellung Galinier und Hao 1999 zuschreiben). Je Iteration werden alle Züge (Klausur in Konflikt,
 anderer Termin) bewertet; der beste nicht tabuisierte Zug wird ausgeführt, ein tabuisierter nur, wenn er den bisher besten
 Wert unterbietet (Aspiration). Gleichstand: Zufall. Abbruch bei 0 Konflikten oder nach `max_iter` Iterationen."""
 
